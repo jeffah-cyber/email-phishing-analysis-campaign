@@ -1,7 +1,7 @@
-# 🧠Email Phishing Analysis Case Study — NovaCart Global Ltd
+#Email Phishing Analysis Project — NovaCart Global Ltd
 
 ## 📘 Overview
-In this case study, I investigate and mitigate a **targeted phishing campaign** against **NovaCart Global Ltd**, a European e-commerce company serving over **120 million users**.  
+In this project, I investigated and mitigated a **targeted phishing campaign** against **NovaCart Global Ltd**, a European e-commerce company serving over **120 million users**.  
 The project demonstrates my ability to conduct **email forensic analysis**, apply **threat intelligence correlation**, and implement **SOC automation** to defend against advanced phishing attacks.
 
 **Key Focus Areas:**
@@ -12,7 +12,7 @@ The project demonstrates my ability to conduct **email forensic analysis**, appl
 
 ---
 
-## 🎯 Objectives and Outcomes
+## Objectives and Outcomes
 
 | Objective | Description | Quantified Outcome |
 |------------|-------------|--------------------|
@@ -88,5 +88,4 @@ This project demonstrates a practical, end-to-end approach to phishing detection
 
 ---
 
-### ⭐ If you found this project interesting, consider giving it a star on GitHub!
 
